@@ -1,56 +1,143 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Home - Victor Miano</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Miano Wachira | Clinical Informatics & Data Analysis</title>
+
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<header>
-    <h1>Victor Miano Wachira</h1>
-    <p>Clinical Officer • Aspiring Data Analyst</p>
+<header class="main-header">
+    <div class="header-content">
+        <h1 class="logo">Victor Miano Wachira</h1>
+        <nav class="main-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="cv.pdf" target="_blank" class="cta-button nav-cta">Download CV</a>
+        </nav>
+    </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-</nav>
+<main>
 
-<div class="container">
-    <h2>About Me</h2>
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="hero-text">
+            <p class="tagline">Clinical Expertise Meets Quantitative Analysis</p>
+            <h1>Driving Healthcare Quality Through Data-Informed Insights</h1>
+            <p>
+                A Clinical Officer with 5 years of frontline patient care experience transitioning into
+                Health Informatics and Data Analysis. I translate complex clinical workflows and patient
+                data into actionable insights that improve healthcare quality and operational efficiency.
+            </p>
+            <a href="#about" class="scroll-button">Discover My Approach ↓</a>
+        </div>
+
+        <div class="hero-image-placeholder"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section container">
+        <div class="about-text">
+            <h2>My Professional Transition</h2>
+            <p>
+                My professional foundation lies in direct patient care, diagnostics, and accurate medical
+                documentation. While working at Juja Nursing Hospital and Holy Family Mission Hospital,
+                I managed both communicable and chronic diseases—work that demanded precise longitudinal
+                patient data tracking and clinical decision-making.
+            </p>
+            <p>
+                This experience revealed that scalable, high-quality healthcare depends on strong data
+                systems and digital infrastructure. I am intentionally bridging clinical domain knowledge
+                with technical skills in health systems management and front-end development to become an
+                effective Health Data Analyst.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills-section container">
+        <h2>Skills Matrix: The Dual Advantage</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-category clinical">
+                <h3>🩺 Clinical Domain Expertise</h3>
+                <ul>
+                    <li><strong>Patient Assessment & Diagnostics:</strong> Comprehensive examinations, history taking, and interpretation of diagnostic results.</li>
+                    <li><strong>Disease Management:</strong> Management of chronic conditions such as hypertension and diabetes, as well as communicable diseases.</li>
+                    <li><strong>Clinical Documentation & Compliance:</strong> Accurate, confidential record-keeping aligned with clinical guidelines.</li>
+                    <li><strong>Patient Education:</strong> Counseling on treatment adherence, prevention, and lifestyle modification.</li>
+                </ul>
+            </div>
+
+            <div class="skill-category technical">
+                <h3>💻 Technical & Informatics Skills</h3>
+                <ul>
+                    <li><strong>Health Systems Management:</strong> Understanding of healthcare workflows and system operations.</li>
+                    <li><strong>IT & Database Fundamentals:</strong> Foundational knowledge of information systems and data organization.</li>
+                    <li><strong>Front-End Web Development:</strong> Building clean, user-friendly interfaces for data presentation.</li>
+                    <li><strong>Data Interpretation & Reporting:</strong> Structuring clinical data for analysis and decision support.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education-section container">
+        <h2>Education & Professional Development</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h4>Bachelor of Science in Clinical Medicine & Community Health</h4>
+                <p>Mount Kenya University, Nairobi</p>
+                <span class="date">Sep 2019 – Aug 2024</span>
+            </div>
+
+            <div class="timeline-item">
+                <h4>Certificate in Front-End Web Development</h4>
+                <p>Udemy</p>
+                <span class="date">Nov 2024 – Feb 2025</span>
+            </div>
+
+            <div class="timeline-item">
+                <h4>Certificate in Health Systems Management</h4>
+                <p>UNICAF University, Malawi</p>
+                <span class="date">Nov 2024 – Jan 2025</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Ready to Explore Data-Driven Healthcare Solutions?</h2>
+            <p>
+                View my project portfolio to see how I apply clinical knowledge
+                to real-world data challenges and system improvements.
+            </p>
+            <a href="projects.html" class="cta-button primary-cta">View Projects</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
     <p>
-        I am a Clinical Medicine professional passionate about using data to improve
-        healthcare systems, workflows, and decision-making. I have hands-on experience
-        in patient assessment, diagnostics, chronic disease management, and preventive
-        healthcare — combined with growing skills in data analysis, IT systems, and 
-        front-end development.
+        Contact:
+        <a href="mailto:mianovictor7@gmail.com">mianovictor7@gmail.com</a> |
+        Phone: +254 712 478 616
     </p>
-
-    <h2>Skills</h2>
-    <ul>
-        <li>Patient Care & Diagnosis</li>
-        <li>Medication Prescription & Treatment Planning</li>
-        <li>Preventive Care & Health Education</li>
-        <li>Minor Surgical Procedures</li>
-        <li>Chronic Disease Management</li>
-        <li>Mental Health Support</li>
-        <li>Health Systems Management</li>
-        <li>IT & Database Management</li>
-        <li>Basic Data Analysis & Information Technology</li>
-    </ul>
-
-    <h2>Education</h2>
-    <ul>
-        <li><strong>BSc Clinical Medicine & Community Health</strong> – Mount Kenya University (2019–2024)</li>
-        <li><strong>Certificate: Health System Management</strong> – UNICAF University (Nov 2024–Jan 2025)</li>
-        <li><strong>Certificate: Front-End Web Development</strong> – Udemy (2024–2025)</li>
-    </ul>
-</div>
-
-<div class="footer">
-    © 2025 Victor Miano
-</div>
+    <p>© 2025 Victor Miano Wachira</p>
+</footer>
 
 </body>
 </html>

@@ -1,69 +1,148 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Projects - Victor Miano</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Victor Miano Wachira</title>
+
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<header>
-    <h1>My Projects</h1>
-    <p>Healthcare • Data Analysis • Clinical Practice</p>
+<header class="main-header">
+    <div class="header-content">
+        <h1 class="logo">Victor Miano Wachira</h1>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="cv.pdf" target="_blank" class="cta-button nav-cta">Download CV</a>
+        </nav>
+    </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-</nav>
+<main>
 
-<div class="container">
-    <h2>Data & System Projects</h2>
+    <!-- PROJECTS HERO -->
+    <section class="hero-section small-hero">
+        <div class="hero-text">
+            <p class="tagline">Applied Clinical Knowledge • Data • Systems</p>
+            <h1>Projects & Practical Experience</h1>
+            <p>
+                A selection of projects demonstrating how I combine clinical expertise,
+                healthcare data, and system thinking to improve patient outcomes and
+                operational efficiency.
+            </p>
+        </div>
+    </section>
 
-    <h3>1. Hospital Readmission Analysis</h3>
+    <!-- DATA PROJECTS -->
+    <section class="projects-section container">
+        <h2>Data & Health System Projects</h2>
+
+        <div class="project-card">
+            <h3>Hospital Readmission Analysis</h3>
+            <p>
+                Analyzed patient records to identify patterns contributing to hospital
+                readmissions. Key factors included chronic disease management gaps,
+                follow-up timing, and medication adherence.
+            </p>
+            <p class="project-impact">
+                <strong>Impact:</strong> Proposed data-driven follow-up strategies to
+                reduce avoidable readmissions and improve continuity of care.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Prescription Pattern Analysis</h3>
+            <p>
+                Examined prescription data to assess medication usage trends, commonly
+                prescribed drugs, and treatment outcomes across patient populations.
+            </p>
+            <p class="project-impact">
+                <strong>Impact:</strong> Insights supported improved pharmacy stock
+                planning and rational drug use.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Health System Workflow Optimization</h3>
+            <p>
+                Mapped patient flow from registration to discharge, identifying delays
+                in triage, consultation, and records management.
+            </p>
+            <p class="project-impact">
+                <strong>Impact:</strong> Recommended workflow and system improvements
+                that reduced average patient waiting time.
+            </p>
+        </div>
+    </section>
+
+    <!-- CLINICAL PROJECTS -->
+    <section class="projects-section container">
+        <h2>Clinical Practice & Case Work</h2>
+
+        <div class="project-card">
+            <h3>Management of Communicable Diseases</h3>
+            <p>
+                Diagnosed and managed malaria, respiratory tract infections, diarrheal
+                diseases, HIV/AIDS, and tuberculosis, including patient counseling
+                and follow-up.
+            </p>
+            <p class="project-impact">
+                <strong>Focus:</strong> Evidence-based treatment and accurate clinical
+                documentation.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Non-Communicable Disease (NCD) Clinic Insights</h3>
+            <p>
+                Managed patients with diabetes, hypertension, asthma, and cardiovascular
+                conditions while tracking long-term outcomes.
+            </p>
+            <p class="project-impact">
+                <strong>Focus:</strong> Longitudinal monitoring and lifestyle-based
+                intervention strategies.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Maternal & Child Health Services</h3>
+            <p>
+                Supported antenatal and postnatal care, immunization programs, and
+                maternal health education.
+            </p>
+            <p class="project-impact">
+                <strong>Focus:</strong> Preventive healthcare and community health outcomes.
+            </p>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Interested in My Analytical Approach?</h2>
+            <p>
+                Let’s discuss how clinical insight and healthcare data can work together
+                to improve health systems.
+            </p>
+            <a href="contact.html" class="cta-button primary-cta">Get in Touch</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
     <p>
-        Identified patterns leading to patient readmissions using patient records.
-        Proposed strategies to reduce avoidable readmissions through better follow-up
-        and chronic disease monitoring.
+        Contact:
+        <a href="mailto:mianovictor7@gmail.com">mianovictor7@gmail.com</a> |
+        Phone: +254 712 478 616
     </p>
-
-    <h3>2. Prescription Pattern Study</h3>
-    <p>
-        Analyzed medication usage, common prescriptions, and treatment outcomes
-        to support better pharmacy planning and drug availability.
-    </p>
-
-    <h3>3. Health System Workflow Optimization</h3>
-    <p>
-        Mapped patient flow from registration to discharge. Highlighted bottlenecks,
-        recommended system improvements, and reduced average waiting time.
-    </p>
-
-
-    <h2>Clinical Case Work</h2>
-
-    <h3>4. Management of Communicable Diseases</h3>
-    <p>
-        Treated cases of malaria, respiratory infections, diarrheal illnesses,
-        HIV/AIDS, and tuberculosis — including diagnosis, medication, and counseling.
-    </p>
-
-    <h3>5. Non-Communicable Diseases Clinic Insights</h3>
-    <p>
-        Managed diabetes, hypertension, asthma, and heart disease, helping patients
-        make lifestyle improvements and monitoring long-term health outcomes.
-    </p>
-
-    <h3>6. Maternal & Child Health Projects</h3>
-    <p>
-        Supported antenatal and postnatal care, provided vaccinations,
-        and guided mothers on preventive healthcare.
-    </p>
-</div>
-
-<div class="footer">
-    © 2025 Victor Miano
-</div>
+    <p>© 2025 Victor Miano Wachira</p>
+</footer>
 
 </body>
 </html>
